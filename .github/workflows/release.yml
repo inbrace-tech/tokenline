@@ -54,7 +54,7 @@ jobs:
 
       - name: Create Release Pull Request or Publish
         id: changesets
-        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         # v2 inputs (v1's publish/title/commit were renamed and now fail the
         # step). It requires @changesets/cli v3, pushes the version commit and
         # the release tag through the GitHub API with the default `github-token`,
